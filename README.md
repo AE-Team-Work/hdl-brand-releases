@@ -1,7 +1,8 @@
-# Haptic Design Lab — 웹 미리보기
+# Haptic Design Lab — 웹 소개 페이지
 
-동운아나텍 Haptic Design Lab 브랜딩 프로젝트의 웹 소개 페이지 **검토용 미리보기**입니다.
-정식 공개 전 사내 피드백 수집을 위한 저장소이며, 아직 비공개 초안입니다.
+동운아나텍 Haptic Design Lab 브랜딩 프로젝트의 웹 소개 페이지입니다. GitHub Pages로 공개되어 있습니다.
+
+**https://ae-team-work.github.io/hdl-brand-releases/**
 
 ## 구성
 
@@ -11,22 +12,25 @@
 | `insert-block.html` | 1단계 — dwanatech.com `/actuator-driver` 페이지용 삽입 블록 |
 | `gallery/` | 데모기 갤러리 (포트폴리오) — 작업 상태는 `gallery/README.md` 참조 |
 
-## 상태
+## 수치 출처
 
-- 측정 수치는 실측값입니다. 지그 3종 비교(60 g · 108 g · 150 g)는 2026-10 SAC Board 실측(DW7917, 1주기 구동 후 0 유지), Before/After(31.3 ms → 9.0 ms)는 마우스 데모 전시 실측입니다.
-- "같은 부품, 전혀 다른 느낌" 섹션의 지그 3종 비교 버튼은 실제로 동작합니다(순수 JS, 외부 의존성 없음).
-- 슬로모션+사운드 영상 자리는 아직 비어 있습니다.
+표시된 측정 수치는 전부 실측값입니다.
 
-## 피드백
+- 지그 3종 비교(60 g · 108 g · 150 g) — 2026-10 SAC Board 실측, DW7917, 1주기 구동 후 0 유지
+- Before / After(31.3 ms → 9.0 ms) — 마우스 데모 전시 실측
 
-페이지 우측 하단 "✉ 피드백 보내기" 버튼으로 보내주세요. 어떤 섹션인지 번호와 함께 적어주시면 반영이 빨라집니다.
+"같은 부품, 전혀 다른 느낌" 섹션의 지그 3종 비교 버튼은 실제로 동작합니다(순수 JS, 외부 의존성 없음).
 
-## 정식 공개 전 해야 할 일
+## 페이지 구조
 
-- [ ] `index.html`, `insert-block.html`에서 `<!-- PREVIEW ONLY --> ... <!-- /PREVIEW ONLY -->` 블록 전부 삭제 (미리보기 배너, 피드백 버튼, noindex 메타, "(실측 전)" 라벨)
-- [x] `[00] ms`, `[0.0] g` 자리값을 실측 데이터로 교체
-- [ ] 슬로모션 + 사운드 영상 삽입
-- [ ] 저장소를 회사 GitHub organization으로 Transfer
+HERO → 01 EVIDENCE → 02 METHOD → 03 SAC → 04 WORK → 05 FAQ → CONTACT
+
+네비게이션 라벨은 IBM Plex Mono 영문으로 통일합니다. 헤드라인은 약속 프레임("스펙은 제품의 완성을 약속하지 않는다")이 1순위, 세계관 문장("스펙은 같아집니다. 느낌은 같아지지 않습니다.")이 서브헤드입니다.
+
+## 남은 일
+
+- [ ] 슬로모션 + 사운드 영상 삽입 (04 WORK 위 자리)
+- [ ] 중국어(간체) 지원 — 툴 주고객이 중국·대만
 
 ---
-노션 "Claude Cowork > Haptic Design LAB 브랜딩" 페이지에 브랜드 체계·결정 사항이 정리되어 있습니다.
+노션 "Claude Cowork > Haptic Design LAB 브랜딩" 페이지에 브랜드 체계·프레임 전략·결정 사항이 정리되어 있습니다.
