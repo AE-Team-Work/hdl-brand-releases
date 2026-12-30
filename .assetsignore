@@ -1,0 +1,8 @@
+wrangler.jsonc
+.assetsignore
+README.md
+.git
+.gitignore
+gallery/README.md
+gallery/design
+gallery/assets/photos/_inbox

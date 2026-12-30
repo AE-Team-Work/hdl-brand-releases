@@ -1,0 +1,9 @@
+{
+  // Haptic Design Lab 소개 페이지 — 정적 자산만 올리는 Worker (서버 코드 없음)
+  // 배포:  npx wrangler login   →   npx wrangler deploy
+  "name": "hdl-brand",
+  "compatibility_date": "2026-12-30",
+  "assets": {
+    "directory": "./"
+  }
+}
